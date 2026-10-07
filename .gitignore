@@ -1,0 +1,15 @@
+node_modules/
+.next/
+test-results/
+playwright-report/
+.env*.local
+*.tsbuildinfo
+.vercel/
+/research/*
+!/research/REFERENCE-RESEARCH.md
+!/research/GITHUB-COVERAGE.md
+!/research/PROMPT-CROSSCHECK.md
+!/research/QA.md
+
+.env*
+!.env.example
